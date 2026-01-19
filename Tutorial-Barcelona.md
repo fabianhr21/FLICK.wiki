@@ -8,7 +8,7 @@ After downloading, locate it in the directoy you want to work and generate all t
 
 From the repository directory, first run:
 
-python clipnbuildings_run.py -id /home/fabianh/GEO_CASES/BARCELONA/275-76/ -r 1000 -o /home/fabianh/GEO_CASES/BARCELONA/275-76/ --output_filename 275-76 
+`python clipnbuildings_run.py -id /home/fabianh/GEO_CASES/BARCELONA/275-76/ -r 1000 -o /home/fabianh/GEO_CASES/BARCELONA/275-76/ --output_filename 275-76` 
 
 This will generate the following files in the output directory:
 
@@ -16,7 +16,7 @@ This will generate the following files in the output directory:
 
 The osm_buildings_polyprep has been already simplified in a way that works for CFD simulation in SOD2D. Otherwise, if you want the whole detail for wind-nn prediction, you should use osm_buildings and modify the config.json since the simplified one is written by default.
 
-After this, you should run '$CITY4CFD/city4cfd /home/fabianh/GEO_CASES/BARCELONA/275-76/output/config.json  --output_dir /home/fabianh/GEO_CASES/BARCELONA/275-76/output/' with your City4CFD path.
+After this, you should run `$CITY4CFD/city4cfd /home/fabianh/GEO_CASES/BARCELONA/275-76/output/config.json  --output_dir /home/fabianh/GEO_CASES/BARCELONA/275-76/output/` with your City4CFD path.
 
 Your output_Buildings.stl should look like this:
 
