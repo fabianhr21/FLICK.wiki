@@ -1,0 +1,1 @@
+This is a tutorial for a random city grid of Barcelona. Pretty much every LiDAR dataset should be processed the same way.
