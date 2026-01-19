@@ -1,0 +1,1 @@
+Now, to use the wind-nn on the generated STL you should have downloaded the generator.pt checkpoint and set the correct environment.
