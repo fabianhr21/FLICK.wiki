@@ -65,11 +65,5 @@ flick_urban/
 └── postprocess/      # tile stitching, velocity maps, visualization
 ```
 
-## External Dependencies (submodules)
-
-| Submodule | URL | Purpose |
-|-----------|-----|---------|
-| City4CFD | https://github.com/tudelft3d/City4CFD | 3D urban geometry from LiDAR + 2D polygons |
-| pyqvarsi | https://gitlab.com/ArnauMiro/pyQvarsi | CFD post-processing library |
 
 [Tutorial Barcelona](https://github.com/fabianhr21/FLICK/wiki/Tutorial-Barcelona)
