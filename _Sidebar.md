@@ -1,6 +1,6 @@
 ## The basics:
 
-* [Install](https://github.com/fabianhr21/FLICK/Install/
+* [Install](https://github.com/fabianhr21/FLICK/Install)
 
 ## Tutorial:
 
