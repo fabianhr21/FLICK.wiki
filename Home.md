@@ -13,28 +13,6 @@ STL/BIM geometry
 [flick_urban.postprocess] →  composited wind field + visualizations
 ```
 
-## Installation
-
-**1. Clone with submodules**
-
-```bash
-git clone https://github.com/fabianhr21/FLICK.git
-cd FLICK
-git submodule update --init --recursive
-```
-
-**2. Install Python package**
-
-```bash
-pip install -e .             # base
-pip install -e .[gpu]        # + PyTorch/CUDA
-```
-
-**3. Compile external tools**
-
-```bash
-bash scripts/compile_tools.sh
-```
 
 Installs system dependencies, compiles City4CFD, and creates the `city4cfd` symlink.
 
