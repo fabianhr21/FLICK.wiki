@@ -1,5 +1,7 @@
 ## The basics:
 
+* [Install](https://github.com/fabianhr21/FLICK/Install/
+
 ## Tutorial:
 
 * [STL Generation](https://github.com/fabianhr21/FLICK/wiki/Tutorial-Barcelona)
