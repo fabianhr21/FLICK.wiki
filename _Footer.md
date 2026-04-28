@@ -1,1 +1,1 @@
-2026 Large-Scale Computational Fluid Dynamics Group at Barcelona Supercomputing Center
+2026 Turbulence & Aerodynamics Research Group at Universitat Politécnica de Catalunya & Large-Scale Computational Fluid Dynamics Group at Barcelona Supercomputing Center
