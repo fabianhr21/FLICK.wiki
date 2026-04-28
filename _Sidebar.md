@@ -2,6 +2,7 @@
 
 * [Install](https://github.com/fabianhr21/FLICK/wiki/Install)
 * [Data Sources](https://github.com/fabianhr21/FLICK/wiki/Data-Sources)
+* [Pipeline](https://github.com/fabianhr21/FLICK/wiki/Pipeline)
 
 ## Tutorial:
 
