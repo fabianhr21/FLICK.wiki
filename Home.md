@@ -1,54 +1,5 @@
 Welcome to the FLICK wiki!
 Here you will find some information and a tutorial for making cities easier!!
 
-## Pipeline
-
-```
-STL/BIM geometry
-      ↓
-[flick_urban.preprocess]  →  H5 file (MASK, HEIGHT, WIND_DIST features)
-      ↓
-[flick_urban.nn]          →  normalized U, V velocity fields (U-Net)
-      ↓
-[flick_urban.postprocess] →  composited wind field + visualizations
-```
-
-
-Installs system dependencies, compiles City4CFD, and creates the `city4cfd` symlink.
-
-
-## Running the Workflow
-
-### Locally
-
-```bash
-# Pre-process STL geometry
-python -c "from flick_urban.preprocess.stl2geo import main; main()" --input grid_of_cubes.stl
-
-# Inference (requires model weights)
-python -c "from flick_urban.nn.inference import main; main()" --data_sample_basename name
-
-# Post-process
-python -c "from flick_urban.postprocess.overlap import main; main()"
-```
-
-### HPC (MareNostrum 5 / SLURM)
-
-```bash
-sbatch scripts/RUN_WORKFLOW.sh grid_of_cubes
-```
-
-Adjust SBATCH parameters in the script. SLURM templates for MN5 partitions p2/p3 are in `scripts/hpc/`.
-
-## Package Structure
-
-```
-flick_urban/
-├── preprocess/       # STL/BIM → H5 feature extraction
-│   └── geo4cfd/      # City4CFD integration + ANSA meshing automation
-├── nn/               # U-Net model, inference
-└── postprocess/      # tile stitching, velocity maps, visualization
-```
-
 
 [Tutorial Barcelona](https://github.com/fabianhr21/FLICK/wiki/Tutorial-Barcelona)
