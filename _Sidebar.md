@@ -1,7 +1,7 @@
 ## The basics:
 
 * [Install](https://github.com/fabianhr21/FLICK/wiki/Install)
-* [Data Sources(https://github.com/fabianhr21/FLICK/wiki/Data-Sources)
+* [Data Sources](https://github.com/fabianhr21/FLICK/wiki/Data-Sources)
 
 ## Tutorial:
 
