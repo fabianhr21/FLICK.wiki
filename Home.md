@@ -26,9 +26,6 @@ git submodule update --init --recursive
 
 # Install base package
 pip install -e .
-
-# Install with GPU/neural-network support (requires PyTorch)
-pip install -e ".[gpu]"
 ```
 
 ### City4CFD (required)
