@@ -7,12 +7,13 @@ Here you will find some information and a tutorial for making cities easier!!
 ## Installation
 
 ### Conda environment
-This scripts uses PDAL library, the easiest way to run is to create a conda environment with:
+Geo4CFD uses PDAL library, the easiest way to run is to create a conda environment with:
 ```
 conda create --name flick_env --file conda_env.txt
 ```
 
 With all the requierements, otherwise, you could install only the requirements and try to get pdal by youserlf.
+Not necesary if not planning to use Geo4CFD
 
 
 ### Python package
